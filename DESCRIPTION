@@ -4,3 +4,4 @@ Title: Generated NEP runtime dependency manifest
 Description: Generated dependencies for delivery patient-count-demo (lep).
 Imports:
     DatabaseConnector
+    jsonlite
